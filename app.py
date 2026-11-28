@@ -36,6 +36,27 @@ def sync_inbox():
         except (ValueError,OSError):pass
 
 
+
+def sync_bundled_finance():
+    """Importa de manera idempotente los tres libros económicos del T3 incluidos en el repositorio."""
+    reference_dir = Path(__file__).resolve().parent / "data" / "referencias"
+    books = {
+        "P1": "CROSLAND_P1_1_11_Evaluacion_Economica (1)(3).xlsx",
+        "P2": "CROSLAND_P2_2_11_Evaluacion_Economica_MRP (1)(1).xlsx",
+        "P3": "CROSLAND_P3_3_11_Evaluacion_Economica_5S_Gestion_Visual.xlsx",
+    }
+    for problem, filename in books.items():
+        path = reference_dir / filename
+        if not path.is_file():
+            st.warning(f"Falta el libro económico {problem}: {filename}")
+            continue
+        try:
+            ingest_excel(path.read_bytes(), path.name)
+        except (ValueError, OSError) as exc:
+            st.warning(f"Error importando la evaluación económica de {problem}: {exc}")
+
+
+sync_bundled_finance()
 sync_inbox()
 st.sidebar.markdown("### WORKSPACE EJECUTIVO")
 pages=["◈  Executive Overview","◉  Semáforos y metas","⚙  P1 · AMFE","▥  P2 · MRP","✓  P3 · 5S / PDI","⌁  Simulador de decisiones","↗  Evaluación económica","◫  Flujos de caja 3 escenarios","⇄  Excel y SQL"]
