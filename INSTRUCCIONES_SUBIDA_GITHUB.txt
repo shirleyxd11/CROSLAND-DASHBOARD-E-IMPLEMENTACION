@@ -1,0 +1,31 @@
+CROSLAND DASHBOARD E IMPLEMENTACIÓN · archivos para subir a GitHub
+================================================================
+1) Extrae este ZIP. Abre la carpeta CROSLAND_GITHUB_LISTO.
+2) En tu repositorio nuevo GitHub, pulsa 'uploading an existing file'
+   o Add file > Upload files.
+3) Arrastra los ARCHIVOS Y CARPETAS que hay DENTRO de esta carpeta.
+   No subas este ZIP ni arrastres la carpeta contenedora.
+4) Verifica que app.py y requirements.txt estén en la raíz de GitHub,
+   junto a las carpetas assets, data e inbox.
+5) Haz commit de los archivos.
+6) Como GitHub puede rechazar carpetas ocultas arrastradas,
+   crea .streamlit/config.toml desde Add file > Create new file,
+   y pega el contenido del archivo CONFIG_TOML_PARA_GITHUB.txt.
+   El archivo CONFIG_TOML_PARA_GITHUB.txt en sí NO es configuración:
+   puedes borrarlo del repositorio luego de crear .streamlit/config.toml.
+7) Para publicar en Streamlit Community Cloud usa:
+   Repositorio: shirleyxd11/CROSLAND-DASHBOARD-E-IMPLEMENTACION
+   Rama: main
+   Archivo principal: app.py
+
+Notas:
+- El paquete no incluye el SQLite local: al iniciarse, la app recrea su
+  base usando data/BASE_CROSLAND_2025.xlsx y los resultados de referencia.
+- Se han omitido capturas de versiones previas y archivos de documentación
+  histórica que no son necesarios para el funcionamiento.
+- GitHub NO aloja directamente la aplicación: Streamlit Cloud la ejecuta.
+- Los registros nuevos guardados en SQLite local NO están garantizados
+  entre reinicios de Streamlit Cloud. Usa los respaldos/exportaciones Excel;
+  para persistencia multiusuario necesitas una base externa.
+- Revisa los Excel y fotos antes de dar acceso público.
+- La publicación real no se ha efectuado.

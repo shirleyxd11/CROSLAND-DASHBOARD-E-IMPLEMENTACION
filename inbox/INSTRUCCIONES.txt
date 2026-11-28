@@ -1,0 +1,8 @@
+CROSLAND · CARPETA DE ENTRADA AUTOMATICA
+
+Coloca aqui archivos Excel (.xlsx) con el formato indicado en la plantilla.
+Se importaran al abrir o interactuar con la aplicacion.
+No se eliminan automaticamente. Si repites el mismo archivo, el hash evita
+duplicarlo; si editas valores, la clave del registro permite actualizarlo.
+
+Tambien puedes arrastrarlos al area de carga dentro de la aplicacion.

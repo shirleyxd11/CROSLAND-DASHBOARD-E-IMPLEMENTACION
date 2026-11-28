@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 350" role="img" aria-label="Ilustración conceptual de ensamblaje de motocicletas en estaciones de producción">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07172F"/><stop offset=".55" stop-color="#0C2C63"/><stop offset="1" stop-color="#133E85"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#718DB4"/><stop offset="1" stop-color="#193559"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FD4558"/><stop offset="1" stop-color="#E31231"/></linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#204172"/><stop offset="1" stop-color="#071C3A"/></linearGradient>
+    <pattern id="grid" width="90" height="48" patternUnits="userSpaceOnUse"><path d="M90 0H0V48" fill="none" stroke="#8AC4FF" stroke-opacity=".09" stroke-width="2"/></pattern>
+    <g id="bike" stroke-linejoin="round">
+      <circle cx="33" cy="94" r="35" fill="#0B1526" stroke="#A2B4C8" stroke-width="6"/>
+      <circle cx="33" cy="94" r="24" fill="#19283F" stroke="#39577E" stroke-width="3"/>
+      <circle cx="33" cy="94" r="5" fill="#E7EDF4"/>
+      <circle cx="236" cy="94" r="35" fill="#0B1526" stroke="#A2B4C8" stroke-width="6"/>
+      <circle cx="236" cy="94" r="24" fill="#19283F" stroke="#39577E" stroke-width="3"/>
+      <circle cx="236" cy="94" r="5" fill="#E7EDF4"/>
+      <path d="M33 94L93 29 175 39 236 94 129 90 93 29 129 90 33 94" fill="none" stroke="#D8E6F7" stroke-width="7"/>
+      <path d="M66 41L107 12 171 13 197 39 161 56 83 54Z" fill="url(#red)" stroke="#FFBBC5" stroke-width="2"/>
+      <path d="M85 11L144 8 159 17 100 19Z" fill="#0B1324" stroke="#B8CBE8" stroke-width="2"/>
+      <path d="M184 37L212 3 244 2" fill="none" stroke="#BECDE0" stroke-width="7"/>
+      <path d="M222 10L250 9" stroke="#101C2E" stroke-width="8" stroke-linecap="round"/>
+      <path d="M222 29L241 38 251 63" fill="none" stroke="#DEE8F2" stroke-width="6"/>
+      <path d="M33 94L77 63 105 78" fill="none" stroke="#697B95" stroke-width="7"/>
+      <rect x="120" y="60" width="45" height="39" rx="8" fill="#27344B" stroke="#B5C9E2" stroke-width="3"/>
+      <rect x="124" y="66" width="37" height="13" rx="3" fill="#879DB7"/>
+      <path d="M153 96L169 105 190 99" fill="none" stroke="#E3E8F1" stroke-width="6"/>
+      <circle cx="250" cy="49" r="10" fill="#A9E5FF" stroke="#D9FBFF" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="1440" height="350" rx="24" fill="url(#bg)"/>
+  <rect width="1440" height="270" rx="24" fill="url(#grid)"/>
+  <path d="M0 258H1440V350H0Z" fill="url(#floor)"/>
+  <path d="M0 267H1440" stroke="#FF233D" stroke-width="5"/>
+  <g opacity=".33" stroke="#80A7D7" stroke-width="8" fill="none">
+    <path d="M60 0V269M340 0V269M620 0V269M900 0V269M1180 0V269M1400 0V269"/>
+    <path d="M0 56H1440M0 155H1440"/>
+  </g>
+  <g fill="#143B72" stroke="#5EA3E5" stroke-width="2" opacity=".8">
+    <rect x="66" y="78" width="172" height="56" rx="4"/><rect x="360" y="78" width="172" height="56" rx="4"/><rect x="651" y="78" width="172" height="56" rx="4"/><rect x="950" y="78" width="172" height="56" rx="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700" fill="#DAEEFF" font-size="18" letter-spacing="1">
+    <text x="85" y="99">ESTACIÓN 01</text><text x="85" y="122" fill="#8AB9ED" font-size="13">RECEPCIÓN</text>
+    <text x="379" y="99">ESTACIÓN 02</text><text x="379" y="122" fill="#8AB9ED" font-size="13">ARMADO</text>
+    <text x="670" y="99">ESTACIÓN 03</text><text x="670" y="122" fill="#8AB9ED" font-size="13">TORQUE / AMFE</text>
+    <text x="969" y="99">ESTACIÓN 04</text><text x="969" y="122" fill="#8AB9ED" font-size="13">INSPECCIÓN PDI</text>
+  </g>
+  <g transform="translate(140 163) scale(.72)"><use href="#bike"/></g>
+  <g transform="translate(450 163) scale(.72)"><use href="#bike"/></g>
+  <g transform="translate(760 163) scale(.72)"><use href="#bike"/></g>
+  <g transform="translate(1070 163) scale(.72)"><use href="#bike"/></g>
+  <g stroke="#FF5B6E" fill="none" stroke-width="8" stroke-linecap="round">
+    <path d="M470 0V55L500 80 489 108"/><path d="M775 0V45L808 70 795 104"/><path d="M1098 0V60L1133 80 1118 111"/>
+  </g>
+  <g fill="#E7F7FF"><circle cx="489" cy="108" r="9"/><circle cx="795" cy="104" r="9"/><circle cx="1118" cy="111" r="9"/></g>
+  <path d="M74 313H1366" stroke="#55A0E5" stroke-opacity=".5" stroke-width="3" stroke-dasharray="12 11"/>
+  <text x="70" y="340" fill="#AACEEB" font-size="12" font-family="Arial,sans-serif" letter-spacing="2">CROSLAND · ESQUEMA CONCEPTUAL DE PLANTA · ENSAMBLAJE Y CALIDAD</text>
+  <rect x="1307" y="23" width="70" height="28" rx="14" fill="#F0263F"/>
+  <text x="1342" y="42" fill="#fff" font-size="13" font-weight="700" text-anchor="middle" font-family="Arial,sans-serif">PHVA</text>
+</svg>
